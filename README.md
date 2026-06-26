@@ -119,4 +119,3 @@ Deadline
 30/09/2025
 Skills
 Proficiency in Adobe Creative Suite (Photoshop, Illustrator, etc.), strong understanding of UI/UX design principles, responsive design expertise.
-
