@@ -37,3 +37,6 @@ DeFi protocol design
 Blockchain integration
 Web3 development
 Token implementation
+#   Build the Future with Us
+We’re a team of builders, thinkers, and explorers using AI, machine learning, and blockchain to solve meaningful problems.
+Explore Open Positions

@@ -347,6 +347,9 @@
   .w-\[150px\] {
     width: 150px;
   }
+  .w-\[200px\] {
+    width: 200px;
+  }
   .w-\[350px\] {
     width: 350px;
   }
@@ -1070,6 +1073,11 @@
   .lg\:w-\[0px\] {
     @media (width >= 64rem) {
       width: 0px;
+    }
+  }
+  .lg\:w-\[300px\] {
+    @media (width >= 64rem) {
+      width: 300px;
     }
   }
   .lg\:w-\[320px\] {
