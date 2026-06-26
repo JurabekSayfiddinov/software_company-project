@@ -37,3 +37,15 @@ DeFi protocol design
 Blockchain integration
 Web3 development
 Token implementation
+#   Build the Future with Us
+We’re a team of builders, thinkers, and explorers using AI, machine learning, and blockchain to solve meaningful problems.
+Explore Open Positions
+#   Open Positions
+Skills
+Proficiency in Adobe Creative Suite (Photoshop, Illustrator, etc.), strong understanding of UI/UX design principles, responsive design expertise.
+Web Designer
+Mobile App Developer
+Digital Marketing Specialist
+Project Manager
+#   Ready to discuss
+Your product needs with Catalyst Analytic experts?
