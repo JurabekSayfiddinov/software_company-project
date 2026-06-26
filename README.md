@@ -40,3 +40,10 @@ Token implementation
 #   Build the Future with Us
 We’re a team of builders, thinkers, and explorers using AI, machine learning, and blockchain to solve meaningful problems.
 Explore Open Positions
+#   Open Positions
+Skills
+Proficiency in Adobe Creative Suite (Photoshop, Illustrator, etc.), strong understanding of UI/UX design principles, responsive design expertise.
+Web Designer
+Mobile App Developer
+Digital Marketing Specialist
+Project Manager
