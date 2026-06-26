@@ -23,3 +23,17 @@ cutting-edge technologies, and a passion for innovation, we are committed to del
 exceptional results for every project we undertake. From captivating web design that
 leaves a lasting impression to seamless web development that ensures optimal
 functionality, we cover every aspect of your online presence.
+#   Machine Learning Solutions
+Custom ML models designed and optimized for your specific business challenges, leveraging cutting-edge deep learning techniques.
+Deep learning model development
+Neural network architecture design
+Computer vision solutions
+Natural language processing
+Model optimization and scaling
+End-to-end blockchain solutions from smart contract development to decentralized application architecture.
+Blockchain Development
+Smart contract development
+DeFi protocol design
+Blockchain integration
+Web3 development
+Token implementation
