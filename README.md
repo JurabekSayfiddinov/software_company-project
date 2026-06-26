@@ -49,3 +49,4 @@ Digital Marketing Specialist
 Project Manager
 #   Ready to discuss
 Your product needs with Catalyst Analytic experts?
+#   WEB DESIGNER
