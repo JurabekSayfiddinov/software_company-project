@@ -9,3 +9,10 @@ decisions with our advanced ML
 models.
 AI Consulting
 Data Engineering
+# Frequently Asked Questions
+What services does Catalyst Analytics provide?
+Catalyst Analytics offers a range of services including design, engineering,
+and project management. We specialize in user experience design, web
+development, mobile app development, custom software development,
+branding and identity, and more.
+Lorem Ipsum is simply dummy text of the printing
